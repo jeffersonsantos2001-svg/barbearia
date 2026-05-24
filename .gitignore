@@ -1,0 +1,15 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Node (caso use depois)
+node_modules/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp

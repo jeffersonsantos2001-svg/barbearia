@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barbearia Premium - Cortes modernos e serviços de qualidade">
+    <title>BARBEARIA - Premium Barber Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <i class="fas fa-cut"></i>
+            <div class="loader-text">BARBEARIA</div>
+        </div>
+    </div>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de agendar um horário" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Botão Flutuante Admin -->
+    <button id="adminAccess" class="admin-access-btn" title="Painel Admin">
+        <i class="fas fa-lock"></i>
+    </button>
+
+    <!-- Header/Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-cut"></i>
+                    <span>BARBEARIA</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#agendamento" class="nav-link">Agendamento</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1920&q=80" alt="Barbearia">
+        </div>
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title reveal-up">
+                <span class="title-line">BARBEARIA</span>
+                <span class="title-subtitle">Premium Barber Shop</span>
+            </h1>
+            <p class="hero-description reveal-up delay-1">
+                Onde estilo encontra tradição. Experiência premium em cortes masculinos.
+            </p>
+            <a href="https://wa.me/5511999999999?text=Olá! Gostaria de agendar um horário" class="cta-button reveal-up delay-2" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                <span>Agendar Horário</span>
+                <div class="button-glow"></div>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Role para descobrir</p>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-subtitle">O que oferecemos</span>
+                <h2 class="section-title">Nossos Serviços</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="servicos-grid">
+                <!-- Serviço 1 -->
+                <div class="servico-card reveal-up">
+                    <div class="card-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3 class="card-title">Corte Tradicional</h3>
+                    <p class="card-description">Corte clássico com técnicas tradicionais e acabamento impecável</p>
+                    <div class="card-price">R$ 45</div>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="servico-card reveal-up delay-1">
+                    <div class="card-icon">
+                        <i class="fas fa-scissors"></i>
+                    </div>
+                    <h3 class="card-title">Corte + Barba</h3>
+                    <p class="card-description">Combo completo com corte moderno e barba alinhada</p>
+                    <div class="card-price">R$ 70</div>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="servico-card reveal-up delay-2">
+                    <div class="card-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 class="card-title">Barba Completa</h3>
+                    <p class="card-description">Tratamento completo com toalha quente e produtos premium</p>
+                    <div class="card-price">R$ 35</div>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Serviço 4 -->
+                <div class="servico-card reveal-up">
+                    <div class="card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="card-title">Sobrancelha</h3>
+                    <p class="card-description">Design e alinhamento profissional de sobrancelhas</p>
+                    <div class="card-price">R$ 20</div>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Serviço 5 -->
+                <div class="servico-card reveal-up delay-1">
+                    <div class="card-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="card-title">Pigmentação</h3>
+                    <p class="card-description">Pigmentação de barba e cabelo com produtos de alta qualidade</p>
+                    <div class="card-price">R$ 80</div>
+                    <div class="card-hover-effect"></div>
+                </div>
+
+                <!-- Serviço 6 -->
+                <div class="servico-card reveal-up delay-2">
+                    <div class="card-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="card-title">Pacote Premium</h3>
+                    <p class="card-description">Experiência completa: corte, barba, sobrancelha e tratamentos</p>
+                    <div class="card-price">R$ 120</div>
+                    <div class="card-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria Section -->
+    <section id="galeria" class="galeria">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-subtitle">Nosso trabalho</span>
+                <h2 class="section-title">Galeria</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="galeria-grid">
+                <div class="galeria-item reveal-up">
+                    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600&q=80" alt="Corte 1">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="galeria-item reveal-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&q=80" alt="Corte 2">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="galeria-item reveal-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80" alt="Corte 3">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="galeria-item reveal-up">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&q=80" alt="Corte 4">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="galeria-item reveal-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&q=80" alt="Corte 5">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="galeria-item reveal-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?w=600&q=80" alt="Corte 6">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-image reveal-left">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80" alt="Sobre nós">
+                    <div class="image-frame"></div>
+                </div>
+                <div class="sobre-text reveal-right">
+                    <span class="section-subtitle">Conheça nossa história</span>
+                    <h2 class="section-title">Tradição e Modernidade</h2>
+                    <div class="title-divider left"></div>
+                    <p class="sobre-description">
+                        Há mais de 10 anos no mercado, a BARBEARIA se consolidou como referência em cortes masculinos premium. Combinamos técnicas tradicionais com as tendências mais modernas do mercado.
+                    </p>
+                    <p class="sobre-description">
+                        Nossa equipe é formada por profissionais altamente qualificados e apaixonados pela arte da barbearia. Utilizamos apenas produtos de alta qualidade para garantir o melhor resultado.
+                    </p>
+                    <div class="sobre-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Anos de experiência</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5000+</div>
+                            <div class="stat-label">Clientes satisfeitos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Dedicação</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendamento Section -->
+    <section id="agendamento" class="agendamento">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-subtitle">Reserve seu horário</span>
+                <h2 class="section-title">Agendamento Online</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="agendamento-content">
+                <form id="agendamentoForm" class="agendamento-form reveal-up">
+                    <div class="form-group">
+                        <label for="nome">
+                            <i class="fas fa-user"></i>
+                            Nome Completo
+                        </label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefone">
+                            <i class="fas fa-phone"></i>
+                            Telefone
+                        </label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="servico">
+                            <i class="fas fa-cut"></i>
+                            Serviço
+                        </label>
+                        <select id="servico" name="servico" required>
+                            <option value="">Selecione um serviço</option>
+                            <option value="Corte Tradicional - R$ 45">Corte Tradicional - R$ 45</option>
+                            <option value="Corte + Barba - R$ 70">Corte + Barba - R$ 70</option>
+                            <option value="Barba Completa - R$ 35">Barba Completa - R$ 35</option>
+                            <option value="Sobrancelha - R$ 20">Sobrancelha - R$ 20</option>
+                            <option value="Pigmentação - R$ 80">Pigmentação - R$ 80</option>
+                            <option value="Pacote Premium - R$ 120">Pacote Premium - R$ 120</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="barbeiro">
+                            <i class="fas fa-user-tie"></i>
+                            Barbeiro
+                        </label>
+                        <select id="barbeiro" name="barbeiro" required>
+                            <option value="">Selecione um barbeiro</option>
+                            <!-- Barbeiros serão carregados dinamicamente -->
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="data">
+                            <i class="fas fa-calendar"></i>
+                            Data
+                        </label>
+                        <input type="date" id="data" name="data" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-clock"></i>
+                            Horário Disponível
+                        </label>
+                        <div id="horariosDisponiveis" class="horarios-grid">
+                            <!-- Horários serão gerados dinamicamente -->
+                        </div>
+                        <input type="hidden" id="horario" name="horario" required>
+                    </div>
+
+                    <button type="submit" class="cta-button">
+                        <i class="fas fa-check"></i>
+                        <span>Confirmar Agendamento</span>
+                        <div class="button-glow"></div>
+                    </button>
+                </form>
+
+                <div class="agendamento-info reveal-up delay-1">
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Horário de Funcionamento</h3>
+                        <p>Segunda a Sexta: 9h às 20h<br>Sábado: 9h às 18h<br>Domingo: Fechado</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-info-circle"></i>
+                        <h3>Importante</h3>
+                        <p>Chegue com 5 minutos de antecedência. Cancelamentos devem ser feitos com 2 horas de antecedência.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-star"></i>
+                        <h3>Atendimento Premium</h3>
+                        <p>Produtos de alta qualidade, ambiente climatizado e café cortesia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Admin Login Modal -->
+    <div id="adminLogin" class="admin-login-overlay" style="display: none;">
+        <div class="admin-login-modal">
+            <button id="closeLogin" class="btn-close-login" title="Fechar">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="admin-login-header">
+                <div class="login-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h2>Acesso Restrito</h2>
+                <p>Digite suas credenciais para acessar o painel administrativo</p>
+            </div>
+            <form id="loginForm" class="admin-login-form" autocomplete="off">
+                <div class="login-field">
+                    <label for="loginUser">
+                        <i class="fas fa-user"></i> Usu�rio
+                    </label>
+                    <input type="text" id="loginUser" placeholder="Digite seu usu�rio" autocomplete="username" required>
+                </div>
+                <div class="login-field">
+                    <label for="loginPass">
+                        <i class="fas fa-key"></i> Senha
+                    </label>
+                    <input type="password" id="loginPass" placeholder="Digite sua senha" autocomplete="current-password" required>
+                </div>
+                <div id="loginError" class="login-error" style="display: none;">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <span id="loginErrorMsg"></span>
+                </div>
+                <button type="submit" class="btn-login">
+                    <i class="fas fa-unlock"></i> Entrar
+                </button>
+            </form>
+        </div>
+    </div>
+<!-- Admin Panel (Hidden by default) -->
+    <section id="admin" class="admin-panel" style="display: none;">
+        <div class="container">
+            <div class="admin-header">
+                <h2><i class="fas fa-calendar-check"></i> Painel Administrativo</h2>
+                                <button id="btnLogout" class="btn-logout" title="Sair">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+                <button id="closeAdmin" class="btn-close-admin">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="admin-filters">
+                <div class="filter-group">
+                    <input type="date" id="adminDataFiltro" class="admin-date-filter" placeholder="Filtrar por data">
+                    <button id="btnFiltrar" class="btn-filtrar">
+                        <i class="fas fa-filter"></i> Filtrar Data
+                    </button>
+                    <button onclick="abrirGerenciamentoBarbeiros()" class="btn-barbeiros">
+                        <i class="fas fa-users-cog"></i> Gerenciar Barbeiros
+                    </button>
+                </div>
+
+                <div class="filter-group">
+                    <input type="text" id="buscaTicket" class="admin-search" placeholder="Buscar por código (BARB-12345)">
+                    <input type="text" id="buscaNome" class="admin-search" placeholder="Buscar por nome ou telefone">
+                    <button id="btnBuscar" class="btn-buscar">
+                        <i class="fas fa-search"></i> Buscar
+                    </button>
+                    <button id="btnLimparBusca" class="btn-limpar-busca">
+                        <i class="fas fa-eraser"></i> Limpar
+                    </button>
+                </div>
+
+                <div class="filter-group">
+                    <select id="filtroStatus" class="admin-status-filter">
+                        <option value="">Todos os status</option>
+                        <option value="pendente">Pendente</option>
+                        <option value="confirmado">Confirmado</option>
+                        <option value="atendido">Atendido</option>
+                        <option value="cancelado">Cancelado</option>
+                    </select>
+                    <button id="btnLimparAgendamentos" class="btn-limpar">
+                        <i class="fas fa-trash"></i> Limpar Todos
+                    </button>
+                </div>
+            </div>
+
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <i class="fas fa-clock"></i>
+                    <div class="stat-info">
+                        <span class="stat-number" id="statPendente">0</span>
+                        <span class="stat-label">Pendentes</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-check-circle"></i>
+                    <div class="stat-info">
+                        <span class="stat-number" id="statConfirmado">0</span>
+                        <span class="stat-label">Confirmados</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-user-check"></i>
+                    <div class="stat-info">
+                        <span class="stat-number" id="statAtendido">0</span>
+                        <span class="stat-label">Atendidos</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-times-circle"></i>
+                    <div class="stat-info">
+                        <span class="stat-number" id="statCancelado">0</span>
+                        <span class="stat-label">Cancelados</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="listaAgendamentos" class="agendamentos-lista">
+                <!-- Agendamentos serão listados aqui -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultar Agendamento Section -->
+    <section id="consultar" class="consultar-agendamento">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-subtitle">Já tem um agendamento?</span>
+                <h2 class="section-title">Consultar Agendamento</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="consultar-content reveal-up">
+                <div class="consultar-box">
+                    <div class="consultar-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Digite seu código de agendamento</h3>
+                    <p>Informe o código que você recebeu ao fazer o agendamento</p>
+                    <div class="consultar-form">
+                        <input
+                            type="text"
+                            id="codigoConsulta"
+                            placeholder="Ex: BARB-83921"
+                            maxlength="11"
+                            autocomplete="off"
+                        >
+                        <button id="btnConsultar" class="btn-consultar">
+                            <i class="fas fa-search"></i>
+                            Consultar
+                        </button>
+                    </div>
+                    <div id="resultadoConsulta" class="resultado-consulta" style="display: none;">
+                        <!-- Resultado será exibido aqui -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section id="depoimentos" class="depoimentos">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-subtitle">O que dizem nossos clientes</span>
+                <h2 class="section-title">Depoimentos</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="depoimentos-carousel">
+                <button class="carousel-btn prev" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <!-- Depoimento 1 -->
+                        <div class="depoimento-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="depoimento-text">
+                                "Melhor barbearia da região! Atendimento impecável e corte perfeito. Virei cliente fiel!"
+                            </p>
+                            <div class="depoimento-author">
+                                <img src="https://i.pravatar.cc/150?img=12" alt="Cliente">
+                                <div class="author-info">
+                                    <h4>Carlos Silva</h4>
+                                    <p>Cliente há 2 anos</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Depoimento 2 -->
+                        <div class="depoimento-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="depoimento-text">
+                                "Profissionais extremamente qualificados. O ambiente é top e o resultado sempre supera as expectativas!"
+                            </p>
+                            <div class="depoimento-author">
+                                <img src="https://i.pravatar.cc/150?img=33" alt="Cliente">
+                                <div class="author-info">
+                                    <h4>Rafael Santos</h4>
+                                    <p>Cliente há 1 ano</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Depoimento 3 -->
+                        <div class="depoimento-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="depoimento-text">
+                                "Experiência premium do início ao fim. Produtos de qualidade e atenção aos detalhes. Recomendo!"
+                            </p>
+                            <div class="depoimento-author">
+                                <img src="https://i.pravatar.cc/150?img=51" alt="Cliente">
+                                <div class="author-info">
+                                    <h4>Lucas Oliveira</h4>
+                                    <p>Cliente há 3 anos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" aria-label="Próximo">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato/Localização Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-subtitle">Venha nos visitar</span>
+                <h2 class="section-title">Localização</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="contato-content">
+                <div class="contato-info reveal-left">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Endereço</h3>
+                            <p>Rua da Barbearia, 123<br>Centro - São Paulo/SP</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Horário de Funcionamento</h3>
+                            <p>Segunda a Sexta: 9h às 20h<br>Sábado: 9h às 18h<br>Domingo: Fechado</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Contato</h3>
+                            <p>(11) 99999-9999<br>contato@barbearia.com</p>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps" target="_blank" class="cta-button secondary">
+                        <i class="fas fa-route"></i>
+                        <span>Como Chegar</span>
+                    </a>
+                </div>
+                <div class="contato-map reveal-right">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1976545983997!2d-46.65844268502207!3d-23.561414984682!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1234567890123!5m2!1spt-BR!2sbr"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Gerenciamento de Barbeiros -->
+    <div id="modalBarbeiros" class="modal-barbeiros" style="display: none;">
+        <div class="modal-barbeiros-content">
+            <div class="modal-barbeiros-header">
+                <h2><i class="fas fa-users-cog"></i> Gerenciar Barbeiros</h2>
+                <button onclick="fecharGerenciamentoBarbeiros()" class="btn-close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="modal-barbeiros-body">
+                <div class="adicionar-barbeiro">
+                    <h3>Adicionar Novo Barbeiro</h3>
+                    <div class="form-adicionar">
+                        <input
+                            type="text"
+                            id="nomeBarbeiro"
+                            placeholder="Nome do barbeiro"
+                            maxlength="50"
+                        >
+                        <button onclick="adicionarBarbeiro()" class="btn-adicionar">
+                            <i class="fas fa-plus"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lista-barbeiros-container">
+                    <h3>Barbeiros Cadastrados</h3>
+                    <div id="listaBarbeiros" class="lista-barbeiros">
+                        <!-- Barbeiros serão listados aqui -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-cut"></i>
+                        <span>BARBEARIA</span>
+                    </div>
+                    <p class="footer-description">
+                        Tradição e modernidade em cortes masculinos premium.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://wa.me/5511999999999" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> (11) 99999-9999</li>
+                        <li><i class="fas fa-envelope"></i> contato@barbearia.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> São Paulo/SP</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BARBEARIA. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
